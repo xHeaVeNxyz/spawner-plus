@@ -1,4 +1,4 @@
-# Spawner Plus 1.0.26
+# Spawner Plus 1.0.28
 
 Fabric mod for Minecraft 26.2.
 
