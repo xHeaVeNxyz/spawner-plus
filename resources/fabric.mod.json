@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "spawner_plus",
+  "version": "1.0.28",
+  "name": "Spawner Plus",
+  "description": "Craft spawners, cycle colored spawner modes with Shift + right click, collect spawn eggs from killed mobs with Looting support, and pick up spawners using Silk Touch.",
+  "authors": [
+    "HeaVeNxyz"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "pl.heavenxyz.spawnerplus.SpawnerPlus"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/spawner_plus/icon.png"
+}

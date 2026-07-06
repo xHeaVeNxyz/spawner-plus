@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "has_iron_bars": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_bars"
+            ]
+          }
+        ]
+      }
+    },
+    "has_ender_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ender_eye"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_iron_bars"
+    ],
+    [
+      "has_ender_eye"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "spawner_plus:mob_spawner"
+    ]
+  },
+  "sends_telemetry_event": false
+}
